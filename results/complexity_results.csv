@@ -1,0 +1,71 @@
+Size,Algorithm,Structure,AvgTimeMs,AvgComparisons
+100,Insertion Sort,ArrayList,0.1758,4950.0
+100,Insertion Sort,LinkedList,0.3077,4950.0
+100,Bubble Sort,ArrayList,0.2599,4950.0
+100,Bubble Sort,LinkedList,0.5295,4950.0
+100,Optimized Bubble Sort,ArrayList,0.2644,4950.0
+100,Optimized Bubble Sort,LinkedList,0.5257,4950.0
+100,Selection Sort,ArrayList,0.2055,4950.0
+100,Selection Sort,LinkedList,0.4140,4950.0
+100,Merge Sort,ArrayList,0.0194,316.0
+100,Merge Sort,LinkedList,0.0177,316.0
+100,Quick Sort,ArrayList,0.0666,4950.0
+100,Quick Sort,LinkedList,0.1506,4950.0
+100,Java Built-in Sort,ArrayList,0.0113,99.0
+100,Java Built-in Sort,LinkedList,0.0102,99.0
+200,Insertion Sort,ArrayList,0.3839,19900.0
+200,Insertion Sort,LinkedList,2.0273,19900.0
+200,Bubble Sort,ArrayList,1.0273,19900.0
+200,Bubble Sort,LinkedList,3.0274,19900.0
+200,Optimized Bubble Sort,ArrayList,0.6335,19900.0
+200,Optimized Bubble Sort,LinkedList,3.0032,19900.0
+200,Selection Sort,ArrayList,0.4146,19900.0
+200,Selection Sort,LinkedList,2.4136,19900.0
+200,Merge Sort,ArrayList,0.0420,732.0
+200,Merge Sort,LinkedList,0.0356,732.0
+200,Quick Sort,ArrayList,0.2305,19900.0
+200,Quick Sort,LinkedList,1.1043,19900.0
+200,Java Built-in Sort,ArrayList,0.0158,199.0
+200,Java Built-in Sort,LinkedList,0.0254,199.0
+300,Insertion Sort,ArrayList,0.8004,44850.0
+300,Insertion Sort,LinkedList,7.4438,44850.0
+300,Bubble Sort,ArrayList,1.4011,44850.0
+300,Bubble Sort,LinkedList,10.9483,44850.0
+300,Optimized Bubble Sort,ArrayList,1.0810,44850.0
+300,Optimized Bubble Sort,LinkedList,11.2551,44850.0
+300,Selection Sort,ArrayList,0.7260,44850.0
+300,Selection Sort,LinkedList,6.9786,44850.0
+300,Merge Sort,ArrayList,0.0762,1180.0
+300,Merge Sort,LinkedList,0.1631,1180.0
+300,Quick Sort,ArrayList,0.5471,44850.0
+300,Quick Sort,LinkedList,3.9529,44850.0
+300,Java Built-in Sort,ArrayList,0.0263,299.0
+300,Java Built-in Sort,LinkedList,0.0280,299.0
+400,Insertion Sort,ArrayList,1.4364,79800.0
+400,Insertion Sort,LinkedList,18.8543,79800.0
+400,Bubble Sort,ArrayList,1.5635,79800.0
+400,Bubble Sort,LinkedList,24.9700,79800.0
+400,Optimized Bubble Sort,ArrayList,3.7878,79800.0
+400,Optimized Bubble Sort,LinkedList,27.4024,79800.0
+400,Selection Sort,ArrayList,1.1547,79800.0
+400,Selection Sort,LinkedList,16.9791,79800.0
+400,Merge Sort,ArrayList,0.1072,1664.0
+400,Merge Sort,LinkedList,0.0926,1664.0
+400,Quick Sort,ArrayList,0.9570,79800.0
+400,Quick Sort,LinkedList,9.9617,79800.0
+400,Java Built-in Sort,ArrayList,0.0246,399.0
+400,Java Built-in Sort,LinkedList,0.0378,399.0
+500,Insertion Sort,ArrayList,2.2243,124750.0
+500,Insertion Sort,LinkedList,40.3111,124750.0
+500,Bubble Sort,ArrayList,2.5683,124750.0
+500,Bubble Sort,LinkedList,52.5567,124750.0
+500,Optimized Bubble Sort,ArrayList,2.3178,124750.0
+500,Optimized Bubble Sort,LinkedList,52.5584,124750.0
+500,Selection Sort,ArrayList,1.6892,124750.0
+500,Selection Sort,LinkedList,34.7845,124750.0
+500,Merge Sort,ArrayList,0.2536,2216.0
+500,Merge Sort,LinkedList,0.1247,2216.0
+500,Quick Sort,ArrayList,2.4095,124750.0
+500,Quick Sort,LinkedList,21.9894,124750.0
+500,Java Built-in Sort,ArrayList,0.0328,499.0
+500,Java Built-in Sort,LinkedList,0.0519,499.0
